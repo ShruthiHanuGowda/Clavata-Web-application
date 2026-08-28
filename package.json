@@ -26,6 +26,7 @@
     "@magic-ext/gdkms": "latest",
     "@magic-ext/react-native-bare-oauth": "latest",
     "@magic-sdk/react-native-bare": "latest",
+    "@magiclabs/react-native-device-crypto": "^0.1.1",
     "@react-native-async-storage/async-storage": "^2.1.2",
     "@react-native-camera-roll/camera-roll": "^7.10.0",
     "@react-native-clipboard/clipboard": "^1.16.2",
